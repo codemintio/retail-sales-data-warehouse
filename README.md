@@ -216,21 +216,20 @@ retail-sales-data-warehouse/
 │   └── source_erp/
 │
 ├── documentation/
-│   ├── architecture/
-│   ├── data_models/
-│   └── project_requirements/
+│   ├── dat_architecture/
+│   ├── data_flow_diagram/
+│   └──connections_of_gold_layer/
+│   └──crm & erp (gold)/
+│   └──crm & erp/
 │
 ├── scripts/
-│   ├── database_setup/
 │   ├── bronze/
 │   ├── silver/
 │   ├── gold/
-│   └── analysis/
 │
 ├── tests/
-│   ├── bronze/
-│   ├── silver/
-│   └── gold/
+│   ├── quality_checks_silver/
+│   └── quality_checks_gold/
 │
 ├── README.md
 ├── LICENSE
