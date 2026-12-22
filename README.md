@@ -58,7 +58,7 @@ The warehouse follows a three-layer Medallion Architecture.
 
 <div align="center">
 
-<img src="documentation/architecture/data_architecture.png" 
+<img src="docs/Data_flow_diagram.png" 
      alt="Retail Sales Data Warehouse Architecture" 
      width="850">
 
